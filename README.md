@@ -1,7 +1,9 @@
 # Jamie Stevens (LuddyQue)
 
 Senior Cloud Solution Architect | Microsoft Secured CSU
+
 Cleared Professional | CMMC-RP | AI-900
+
 B.S. Artificial Intelligence - IU Luddy School, Indianapolis (in progress)
 
 Building toward federal AI delivery and responsible AI architecture
