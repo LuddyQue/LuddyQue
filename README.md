@@ -1,16 +1,17 @@
-## Hi there 👋
+# Jamie Stevens (LuddyQue)
 
-<!--
-**LuddyQue/LuddyQue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Cloud Solution Architect | Microsoft Secured CSU
+Cleared Professional | CMMC-RP | AI-900
+B.S. Artificial Intelligence - IU Luddy School, Indianapolis (in progress)
 
-Here are some ideas to get you started:
+Building toward federal AI delivery and responsible AI architecture
+in cleared and compliance-sensitivite environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Focus
+- Azure cloud architecture (AZ-104 -> AI-102 -> AZ-305 -> SC-100)
+- Python fundamentals - IU Luddy CSCI-A204
+- GCC-H / CUI delivery for DoD and DIB customers
+
+## Background
+USAF Lieutenant Colonel (Ret.) | Enterprise Technology Exeuctive
+25+ years in federal IT, cybersecurity, and cloud modernization 
